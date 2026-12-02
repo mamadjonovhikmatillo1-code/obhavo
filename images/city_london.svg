@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="londonSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="60%" stop-color="#13253f"/>
+      <stop offset="100%" stop-color="#1c3352"/>
+    </linearGradient>
+    <linearGradient id="thames" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#091526"/>
+      <stop offset="100%" stop-color="#040912"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#londonSky)"/>
+  <rect y="500" width="1200" height="175" fill="url(#thames)"/>
+  <g fill="#0b1729">
+    <rect x="60" y="350" width="180" height="150"/>
+    <rect x="270" y="310" width="120" height="190"/>
+    <rect x="430" y="360" width="210" height="140"/>
+    <rect x="820" y="330" width="150" height="170"/>
+    <rect x="1000" y="365" width="140" height="135"/>
+  </g>
+  <path d="M0 440 L340 440 M340 440 L600 320 L860 440 M860 440 L1200 440" stroke="#38bdf8" stroke-width="3" fill="none" opacity="0.5"/>
+  <g fill="#122136" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="2">
+    <rect x="320" y="210" width="44" height="290"/>
+    <polygon points="320,210 342,165 364,210"/>
+    <rect x="840" y="210" width="44" height="290"/>
+    <polygon points="840,210 862,165 884,210"/>
+  </g>
+  <rect x="364" y="245" width="476" height="14" fill="#1b314f"/>
+  <rect x="364" y="428" width="476" height="14" fill="#1b314f"/>
+  <g fill="#0e1b2f">
+    <rect x="665" y="185" width="64" height="315"/>
+    <polygon points="665,185 697,115 729,185"/>
+  </g>
+  <circle cx="697" cy="235" r="20" fill="#fde68a" opacity="0.9"/>
+  <g stroke="#38bdf8" stroke-width="2" opacity="0.3">
+    <line x1="330" y1="530" x2="360" y2="530"/>
+    <line x1="680" y1="540" x2="720" y2="540"/>
+    <line x1="845" y1="535" x2="880" y2="535"/>
+    <line x1="670" y1="570" x2="730" y2="570"/>
+  </g>
+  <g fill="#fbbf24" opacity="0.6">
+    <rect x="90" y="380" width="8" height="8"/>
+    <rect x="120" y="380" width="8" height="8"/>
+    <rect x="150" y="410" width="8" height="8"/>
+    <rect x="470" y="390" width="8" height="8"/>
+    <rect x="510" y="390" width="8" height="8"/>
+    <rect x="550" y="420" width="8" height="8"/>
+  </g>
+</svg>

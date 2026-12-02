@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="nySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="65%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#nySky)"/>
+  <rect y="520" width="1200" height="155" fill="#040812"/>
+  <g fill="#0a101d">
+    <rect x="50" y="270" width="85" height="250"/>
+    <rect x="155" y="210" width="105" height="310"/>
+    <rect x="280" y="300" width="80" height="220"/>
+    <rect x="380" y="160" width="110" height="360"/>
+    <rect x="520" y="130" width="90" height="390"/>
+    <polygon points="540,130 565,55 590,130"/>
+    <rect x="640" y="220" width="115" height="300"/>
+    <rect x="775" y="190" width="95" height="330"/>
+    <rect x="890" y="260" width="110" height="260"/>
+    <rect x="1020" y="290" width="120" height="230"/>
+  </g>
+  <g fill="#f8fafc" opacity="0.65">
+    <rect x="175" y="240" width="6" height="8"/>
+    <rect x="195" y="240" width="6" height="8"/>
+    <rect x="215" y="240" width="6" height="8"/>
+    <rect x="175" y="270" width="6" height="8"/>
+    <rect x="215" y="270" width="6" height="8"/>
+    <rect x="405" y="190" width="7" height="9"/>
+    <rect x="430" y="190" width="7" height="9"/>
+    <rect x="455" y="190" width="7" height="9"/>
+    <rect x="405" y="220" width="7" height="9"/>
+    <rect x="455" y="220" width="7" height="9"/>
+    <rect x="545" y="165" width="7" height="9"/>
+    <rect x="570" y="165" width="7" height="9"/>
+    <rect x="545" y="195" width="7" height="9"/>
+    <rect x="570" y="195" width="7" height="9"/>
+    <rect x="665" y="250" width="7" height="9"/>
+    <rect x="695" y="250" width="7" height="9"/>
+    <rect x="800" y="220" width="7" height="9"/>
+    <rect x="825" y="220" width="7" height="9"/>
+  </g>
+  <g fill="#fbbf24" opacity="0.75">
+    <rect x="562" y="55" width="6" height="25"/>
+    <rect x="195" y="310" width="8" height="8"/>
+    <rect x="430" y="280" width="8" height="8"/>
+    <rect x="695" y="310" width="8" height="8"/>
+    <rect x="920" y="320" width="8" height="8"/>
+  </g>
+  <g stroke="#94a3b8" stroke-width="2" opacity="0.25">
+    <line x1="180" y1="545" x2="230" y2="545"/>
+    <line x1="410" y1="560" x2="470" y2="560"/>
+    <line x1="540" y1="545" x2="600" y2="545"/>
+    <line x1="790" y1="555" x2="845" y2="555"/>
+  </g>
+</svg>
